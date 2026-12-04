@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoWorld – From Awareness to Action</title>
+  <!-- Google Fonts: Poppins & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Sticky Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-icon" aria-hidden="true">🌿</span>
+        <span class="brand-text">Eco<strong>World</strong></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#awareness">Awareness</a>
+        <a href="#simulator">Impact Lab</a>
+        <a href="#ecomirror">EcoMirror</a>
+        <a href="#ecorescue">EcoRescue</a>
+        <a href="#challenges">Challenges</a>
+        <a href="#pledge-wall">Pledge Wall</a>
+        <a href="#wastewise">Quiz</a>
+        <a href="#journey" class="nav-cta">Journey (<span id="navPoints">0</span> pts)</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-badge">✨ Colorful Sustainability Studio • Awareness to Action</span>
+        <h1>Turn Everyday Habits Into Living Change.</h1>
+        <p class="hero-subtitle">
+          Explore vibrant visual guides, test your daily routines with EcoMirror, simulate habit shifts, take eco-pledges, and earn Green Points on your journey.
+        </p>
+        <div class="hero-actions">
+          <a href="#ecomirror" class="btn btn-primary">Start EcoMirror</a>
+          <a href="#simulator" class="btn btn-secondary">Try Impact Lab</a>
+        </div>
+
+        <!-- Live Connected Dashboard Strip -->
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <span class="stat-value" id="heroPledgeCount">0</span>
+            <span class="stat-label">Pledges Taken</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-value" id="heroPointsCount">0</span>
+            <span class="stat-label">Your Green Points</span>
+          </div>
+          <div class="stat-pill">
+            <span class="stat-value" id="heroBadgeCount">0 / 4</span>
+            <span class="stat-label">Badges Unlocked</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Hero Visual Card + Daily Spark -->
+      <div class="hero-showcase">
+        <div class="showcase-photo-card">
+          <img
+            src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=80"
+            alt="Hands holding a young green plant sprout in sunlight"
+          />
+          <div class="showcase-caption">
+            <span class="mini-chip">🌱 Daily Action Spark</span>
+            <p id="dailySparkText">Carry a reusable bottle today and skip one single-use plastic cup.</p>
+            <button type="button" class="spark-btn" id="newSparkBtn">New Spark ↻</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: Awareness Media, Colorful Infographic Gallery & Myth-Buster Cards -->
+  <section class="section section-light" id="awareness">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Visual Hub &amp; Myth Busters</span>
+        <h2>Environmental Awareness &amp; Pictures</h2>
+        <p>Watch our featured briefing, browse four colorful visual pillars, and click any Myth-Buster card to flip the truth.</p>
+      </div>
+
+      <!-- Embedded Awareness Video -->
+      <div class="video-card">
+        <div class="video-wrapper">
+          <video id="awarenessVideo" controls preload="metadata" poster="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80">
+            <source src="assets/eco-awareness.mp4" type="video/mp4" />
+            Your browser does not support the HTML5 video tag. Add <code>eco-awareness.mp4</code> to <code>assets/</code> to play local video.
+          </video>
+        </div>
+        <div class="video-caption">
+          <div>
+            <h3>Why Everyday Habits Matter</h3>
+            <p>Small, consistent shifts in water, energy, and waste compound into visible campus impact.</p>
+          </div>
+          <span class="pill-tag">Featured Briefing</span>
+        </div>
+      </div>
+
+      <!-- Colorful Infographic Gallery with Pictures -->
+      <div class="infographic-grid">
+        <article class="info-card card-forest">
+          <div class="info-img-box">
+            <img
+              src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=700&q=80"
+              alt="Sunlit forest trees representing forest conservation"
+            />
+          </div>
+          <div class="info-body">
+            <span class="topic-badge badge-forest">🌲 Forests</span>
+            <h3>Protect Green Canopies</h3>
+            <p>Forests cool neighborhoods, shelter wildlife, and filter air. Digital notes and tree care keep canopies thriving.</p>
+          </div>
+        </article>
+
+        <article class="info-card card-water">
+          <div class="info-img-box">
+            <img
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80"
+              alt="Clear turquoise water and gentle waves representing water conservation"
+            />
+          </div>
+          <div class="info-body">
+            <span class="topic-badge badge-water">💧 Water</span>
+            <h3>Save Every Drop</h3>
+            <p>Fixing leaks, turning off taps while brushing, and shorter showers protect clean freshwater supplies.</p>
+          </div>
+        </article>
+
+        <article class="info-card card-waste">
+          <div class="info-img-box">
+            <img
+              src="https://images.unsplash.com/photo-1532996162724-8657327724e0?auto=format&fit=crop&w=700&q=80"
+              alt="Recyclable materials and sustainable sorting"
+            />
+          </div>
+          <div class="info-body">
+            <span class="topic-badge badge-waste">♻️ Recycling</span>
+            <h3>Sort Cleanly at Source</h3>
+            <p>Keeping wet organic waste separate from clean dry recyclables prevents contamination and landfill methane.</p>
+          </div>
+        </article>
+
+        <article class="info-card card-climate">
+          <div class="info-img-box">
+            <img
+              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=700&q=80"
+              alt="Solar panels in bright sunlight representing clean energy and climate awareness"
+            />
+          </div>
+          <div class="info-body">
+            <span class="topic-badge badge-climate">☀️ Climate</span>
+            <h3>Clean Power &amp; Transit</h3>
+            <p>Cutting standby power, walking or cycling short distances, and picking seasonal food reduce everyday strain.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Creative Feature: Click-to-Reveal Eco Myth Busters -->
+      <div class="myth-section">
+        <h3 class="sub-heading">💡 Quick Eco Myth-Busters (Click to Flip)</h3>
+        <div class="myth-grid" id="mythGrid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creative Feature Section: Interactive Habit Impact Simulator -->
+  <section class="section section-vibrant" id="simulator">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Sandbox</span>
+        <h2>Habit Impact Simulator</h2>
+        <p>Slide your weekly reusable &amp; energy-saving habits to see an estimated weekly habit projection (illustrative habit model).</p>
+      </div>
+
+      <div class="simulator-card card">
+        <div class="sliders-col">
+          <div class="slider-group">
+            <div class="slider-top">
+              <label for="sliderBottles">Reusable Bottle / Cup Swaps per Week</label>
+              <strong id="valBottles">5</strong>
+            </div>
+            <input type="range" id="sliderBottles" min="0" max="21" value="5" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <label for="sliderSwitchOff">Rooms / Plugs Switched Off Daily</label>
+              <strong id="valSwitchOff">3</strong>
+            </div>
+            <input type="range" id="sliderSwitchOff" min="0" max="10" value="3" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <label for="sliderWaterMindful">Mindful Tap &amp; Shower Days / Week</label>
+              <strong id="valWaterMindful">4</strong>
+            </div>
+            <input type="range" id="sliderWaterMindful" min="0" max="7" value="4" />
+          </div>
+        </div>
+
+        <div class="sim-results-col">
+          <div class="sim-box sim-mint">
+            <span class="sim-num" id="simPlasticAvoided">5</span>
+            <span class="sim-label">Single-Use Items Skipped / Wk</span>
+          </div>
+          <div class="sim-box sim-sky">
+            <span class="sim-num" id="simWaterSaved">60 L</span>
+            <span class="sim-label">Estimated Water Saved / Wk</span>
+          </div>
+          <div class="sim-box sim-amber">
+            <span class="sim-num" id="simHabitScore">42 pts</span>
+            <span class="sim-label">Weekly Habit Momentum</span>
+          </div>
+          <p class="sim-note">
+            *Illustrative projection based on simple habit multipliers, not a certified environmental measurement.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: EcoMirror – Discover Your Green Habits -->
+  <section class="section section-alt" id="ecomirror">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Self-Reflection Tool</span>
+        <h2>EcoMirror – Discover Your Green Habits</h2>
+        <p>Answer five quick questions about your daily routine to generate a personalized habit report and a 7-day improvement plan.</p>
+      </div>
+
+      <div class="mirror-layout">
+        <form id="ecoMirrorForm" class="card form-card">
+          <div class="form-group">
+            <label for="qTransport">1. How do you usually commute to college or work?</label>
+            <select id="qTransport" required>
+              <option value="3">Walk, bicycle, or electric transit</option>
+              <option value="2" selected>Public bus, metro, or carpool</option>
+              <option value="1">Personal petrol/diesel vehicle alone</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="qPlastic">2. How often do you carry a reusable water bottle or bag?</label>
+            <select id="qPlastic" required>
+              <option value="3">Almost always (every day)</option>
+              <option value="2" selected>Sometimes (a few days a week)</option>
+              <option value="1">Rarely (mostly buy single-use items)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="qEnergy">3. What happens to electronics and lights when you leave a room?</label>
+            <select id="qEnergy" required>
+              <option value="3">Switched off at the wall plug immediately</option>
+              <option value="2" selected>Lights off, chargers/devices left plugged in</option>
+              <option value="1">Often left running in standby mode</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="qWater">4. How mindful are you of daily water usage?</label>
+            <select id="qWater" required>
+              <option value="3">Active saver (short showers, tap off while brushing)</option>
+              <option value="2" selected>Moderate awareness</option>
+              <option value="1">Rarely track water flow duration</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="qWaste">5. How do you handle daily waste and leftovers?</label>
+            <select id="qWaste" required>
+              <option value="3">Segregate wet/dry waste &amp; plan meals to avoid waste</option>
+              <option value="2" selected>Recycle occasionally, minimal food waste</option>
+              <option value="1">Throw all waste into a single bin</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Generate My Habit Report</button>
+          <p class="disclaimer-note">
+            *Educational Habit Reflection: Evaluates behavioral consistency for self-improvement, not a scientific carbon-footprint calculation.
+          </p>
+        </form>
+
+        <div class="card report-card" id="ecoMirrorResult">
+          <div class="empty-state" id="mirrorPlaceholder">
+            <span class="empty-icon">🪞</span>
+            <h3>Your Personalized Report Awaits</h3>
+            <p>Complete the 5 habit questions on the left to unlock your lifestyle tier, tailored action tips, and a structured 7-day eco-challenge.</p>
+          </div>
+
+          <div class="report-content hidden" id="mirrorReportContent">
+            <div class="report-header">
+              <span class="tier-badge" id="mirrorTierBadge">Eco Explorer</span>
+              <span class="score-pill" id="mirrorScoreText">Habit Score: 10 / 15</span>
+            </div>
+            <h3 id="mirrorHeadline">You have a solid sustainability foundation!</h3>
+            <p id="mirrorSummary"></p>
+
+            <h4>Tailored Habit Suggestions</h4>
+            <ul class="styled-list" id="mirrorSuggestions"></ul>
+
+            <h4>Your 7-Day Eco-Friendly Challenge</h4>
+            <div class="seven-day-grid" id="sevenDayPlan"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: EcoRescue – Find Your Eco Solution -->
+  <section class="section section-light" id="ecorescue">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Instant Action Guide</span>
+        <h2>EcoRescue – Find Your Eco Solution</h2>
+        <p>Select an everyday environmental problem below to reveal practical remedies and a "Try This Today" micro-action.</p>
+      </div>
+
+      <div class="rescue-tabs" id="rescueTabs" role="tablist">
+        <button class="rescue-tab active" data-problem="plastic">Single-Use Plastic</button>
+        <button class="rescue-tab" data-problem="water">Water Wastage</button>
+        <button class="rescue-tab" data-problem="food">Food Waste</button>
+        <button class="rescue-tab" data-problem="electricity">Electricity Consumption</button>
+        <button class="rescue-tab" data-problem="segregation">Waste Segregation</button>
+      </div>
+
+      <div class="card rescue-display" id="rescueDisplay"></div>
+    </div>
+  </section>
+
+  <!-- Section 4: Daily Eco Challenges & My Green Journey Dashboard -->
+  <section class="section section-alt" id="challenges">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Gamified Action &amp; Progress</span>
+        <h2>Daily Eco Challenges &amp; My Green Journey</h2>
+        <p>Complete daily tasks to earn Green Points, unlock badges, and level up your personal sustainability profile.</p>
+      </div>
+
+      <div class="journey-grid">
+        <div class="card">
+          <div class="card-top-row">
+            <h3>Today's Action Tasks</h3>
+            <span class="pill-tag">+20 pts per task</span>
+          </div>
+          <p class="card-sub">Each task can be completed once so points stay fair and meaningful.</p>
+          <div class="challenge-list" id="challengeList"></div>
+        </div>
+
+        <div class="card journey-dashboard" id="journey">
+          <div class="card-top-row">
+            <h3>My Green Journey</h3>
+            <span class="level-badge" id="journeyLevel">Seedling</span>
+          </div>
+
+          <div class="progress-wrapper">
+            <div class="progress-labels">
+              <span>Progress to Eco Champion</span>
+              <span id="progressPercent">0%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="journeyProgressBar" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <span class="metric-num" id="dashPoints">0</span>
+              <span class="metric-title">Green Points</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num" id="dashChallenges">0</span>
+              <span class="metric-title">Tasks Done</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num" id="dashPledges">0</span>
+              <span class="metric-title">Pledges Made</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num" id="dashQuizScore">0/5</span>
+              <span class="metric-title">Best Quiz Score</span>
+            </div>
+          </div>
+
+          <h4>Achievement Badges</h4>
+          <div class="badges-grid" id="badgesGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Digital Eco Pledge Wall -->
+  <section class="section section-light" id="pledge-wall">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Commitment Board</span>
+        <h2>Digital Eco Pledge Wall</h2>
+        <p>Commit to one eco-friendly action. Stored in a JavaScript array + LocalStorage and rendered live (+30 pts).</p>
+      </div>
+
+      <div class="pledge-layout">
+        <form id="pledgeForm" class="card form-card" novalidate>
+          <h3>Sign Your Eco Pledge</h3>
+          <div class="form-group">
+            <label for="pledgeName">Your Name</label>
+            <input type="text" id="pledgeName" placeholder="e.g., Kavya Nair" maxlength="50" required />
+          </div>
+
+          <div class="form-group">
+            <label for="pledgeCategory">Focus Pillar</label>
+            <select id="pledgeCategory">
+              <option value="💧 Water">💧 Water Conservation</option>
+              <option value="⚡ Energy">⚡ Energy Saving</option>
+              <option value="♻️ Zero Waste">♻️ Waste &amp; Plastic Reduction</option>
+              <option value="🌲 Nature">🌲 Trees &amp; Green Living</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="pledgeAction">Eco-Friendly Action</label>
+            <textarea id="pledgeAction" rows="3" placeholder="e.g., I will carry a reusable bottle and cloth bag every day." maxlength="180" required></textarea>
+          </div>
+
+          <p class="form-error" id="pledgeError" role="alert"></p>
+          <button type="submit" class="btn btn-primary btn-full">Post Pledge to Wall</button>
+        </form>
+
+        <div class="pledge-feed-container">
+          <div class="feed-header">
+            <h3>Live Community Pledges</h3>
+            <span class="counter-badge">Total Pledges: <strong id="totalPledgeCount">0</strong></span>
+          </div>
+          <div class="pledge-cards-grid" id="pledgeCardsGrid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: WasteWise – Eco Quiz Game -->
+  <section class="section section-alt" id="wastewise">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Interactive Learning</span>
+        <h2>WasteWise – Eco Segregation Quiz</h2>
+        <p>Test your waste segregation knowledge. Earn +10 points for each right answer!</p>
+      </div>
+
+      <div class="card quiz-card" id="quizContainer">
+        <div class="quiz-top">
+          <span id="quizProgress">Question 1 of 5</span>
+          <span class="pill-tag" id="quizLiveScore">Score: 0</span>
+        </div>
+
+        <div id="quizBody">
+          <h3 id="quizQuestion">Loading question...</h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <div class="quiz-feedback hidden" id="quizFeedback"></div>
+          <button type="button" class="btn btn-primary hidden" id="nextQuestionBtn">Next Question</button>
+        </div>
+
+        <div class="quiz-summary hidden" id="quizSummary">
+          <span class="tier-badge">Quiz Completed</span>
+          <h3 id="finalQuizHeadline">You scored 4 out of 5!</h3>
+          <p id="finalQuizMessage"></p>
+          <button type="button" class="btn btn-primary" id="restartQuizBtn">Restart Quiz</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: GreenVersus & ReuseLoop -->
+  <section class="section section-light" id="community">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Campus Collaboration</span>
+        <h2>GreenVersus Leaderboard &amp; ReuseLoop</h2>
+        <p>Compare department demo standings and share reusable books, stationery, or containers locally.</p>
+      </div>
+
+      <div class="community-grid">
+        <div class="card">
+          <div class="card-top-row">
+            <h3>GreenVersus – Department Leaderboard</h3>
+            <span class="demo-tag">Sample Demo Data</span>
+          </div>
+          <p class="card-sub">Friendly sample comparison across engineering departments.</p>
+
+          <div class="leaderboard-list" id="leaderboardList"></div>
+
+          <div class="info-banner">
+            <strong>Note:</strong> Uses sample demonstration data in the browser. Real multi-user updates across devices require a shared backend database.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-top-row">
+            <h3>ReuseLoop – Campus Item Exchange</h3>
+            <span class="pill-tag">Local Demo</span>
+          </div>
+          <p class="card-sub">Add reusable items locally. No personal contact info is collected.</p>
+
+          <form id="reuseForm" class="inline-reuse-form" novalidate>
+            <input type="text" id="reuseItemName" placeholder="Item name (e.g., Calculus Textbook)" maxlength="60" required />
+            <select id="reuseCategory">
+              <option value="Books">Books</option>
+              <option value="Stationery">Stationery</option>
+              <option value="Containers">Containers</option>
+              <option value="Lab Gear">Lab Gear</option>
+            </select>
+            <select id="reuseCondition">
+              <option value="Like New">Like New</option>
+              <option value="Good">Good</option>
+              <option value="Usable">Usable</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Add</button>
+          </form>
+          <p class="form-error" id="reuseError" role="alert"></p>
+
+          <div class="reuse-list" id="reuseList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modern Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-icon">🌿</span>
+          <span class="brand-text">Eco<strong>World</strong></span>
+        </a>
+        <p class="footer-desc">
+          From Awareness to Action — an interactive sustainability platform turning everyday curiosity into real habits.
+        </p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#awareness">Awareness &amp; Pictures</a></li>
+          <li><a href="#simulator">Impact Simulator</a></li>
+          <li><a href="#ecomirror">EcoMirror</a></li>
+          <li><a href="#ecorescue">EcoRescue</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Participate</h4>
+        <ul class="footer-links">
+          <li><a href="#challenges">Daily Challenges</a></li>
+          <li><a href="#pledge-wall">Pledge Wall</a></li>
+          <li><a href="#wastewise">WasteWise Quiz</a></li>
+          <li><a href="#journey">My Green Journey</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Built with HTML5, CSS3 &amp; Vanilla JavaScript • EcoWorld Team Project</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
